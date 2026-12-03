@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+pypdf
+websockets
+httpx
+pytest
+pytest-asyncio
